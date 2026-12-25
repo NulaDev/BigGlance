@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="Clock">
+    <!-- 0 = follow system, 1 = 24h, 2 = 12h -->
+    <entry name="hourFormat" type="Int"><default>0</default></entry>
+    <entry name="leadingZero" type="Bool"><default>true</default></entry>
+    <entry name="showSeconds" type="Bool"><default>false</default></entry>
+    <!-- 0 = steady, 1 = soft pulse, 2 = blink -->
+    <entry name="colonStyle" type="Int"><default>0</default></entry>
+    <entry name="showDate" type="Bool"><default>true</default></entry>
+    <entry name="dateFormat" type="String"><default>dddd · d MMMM</default></entry>
+  </group>
+
+  <group name="Layout">
+    <!-- 0 = top, 1 = centre, 2 = bottom -->
+    <entry name="verticalAlign" type="Int"><default>1</default></entry>
+    <!-- 0 = fill the widget -->
+    <entry name="maxSize" type="Int"><default>0</default></entry>
+  </group>
+
+  <group name="Appearance">
+    <entry name="fontFamily" type="String"><default></default></entry>
+    <!-- index into [100, 200, 300, 400, 500, 700, 900] -->
+    <entry name="fontWeightIndex" type="Int"><default>1</default></entry>
+    <!-- 0 = solid, 1 = outline, 2 = glass -->
+    <entry name="digitStyle" type="Int"><default>0</default></entry>
+    <!-- 0 = theme text, 1 = accent, 2 = accent gradient, 3 = aurora, 4 = time of day, 5 = palette, 6 = custom gradient -->
+    <entry name="colorMode" type="Int"><default>2</default></entry>
+    <entry name="paletteIndex" type="Int"><default>0</default></entry>
+    <entry name="customA" type="Color"><default>#00c6ff</default></entry>
+    <entry name="customB" type="Color"><default>#a033ff</default></entry>
+    <entry name="customC" type="Color"><default>#ff00cc</default></entry>
+    <!-- 0 = Plasma theme, 1 = custom, 2 = wallpaper -->
+    <entry name="accentSource" type="Int"><default>0</default></entry>
+    <entry name="customAccent" type="Color"><default>#7aa2f7</default></entry>
+    <!-- date / weather / song text: 0 = system theme, 1 = match digits, 2 = white, 3 = custom -->
+    <entry name="infoColorMode" type="Int"><default>0</default></entry>
+    <entry name="infoCustom" type="Color"><default>#ffffff</default></entry>
+    <entry name="infoBackdrop" type="Bool"><default>false</default></entry>
+    <entry name="glow" type="Bool"><default>true</default></entry>
+    <entry name="glowStrength" type="Int"><default>55</default></entry>
+    <entry name="shadow" type="Bool"><default>true</default></entry>
+    <entry name="shadowStrength" type="Int"><default>60</default></entry>
+  </group>
+
+  <group name="Animation">
+    <!-- 0 roll, 1 fade + zoom, 2 none, 3 split-flap, 4 blur morph, 5 slot spin -->
+    <entry name="animStyle" type="Int"><default>0</default></entry>
+    <entry name="animDuration" type="Int"><default>450</default></entry>
+    <entry name="hourChime" type="Bool"><default>true</default></entry>
+    <entry name="showSecondsBar" type="Bool"><default>true</default></entry>
+    <entry name="showDayProgress" type="Bool"><default>false</default></entry>
+    <entry name="dayStart" type="Int"><default>0</default></entry>
+    <entry name="dayEnd" type="Int"><default>24</default></entry>
+  </group>
+
+  <group name="Info">
+    <entry name="showWeather" type="Bool"><default>false</default></entry>
+    <entry name="weatherCity" type="String"><default></default></entry>
+    <!-- 0 = °C, 1 = °F -->
+    <entry name="weatherUnit" type="Int"><default>0</default></entry>
+    <entry name="showNowPlaying" type="Bool"><default>true</default></entry>
+    <entry name="hoverCard" type="Bool"><default>true</default></entry>
+    <entry name="secondTimezone" type="String"><default></default></entry>
+  </group>
+
+  <group name="Behaviour">
+    <!-- 0 = nothing, 1 = run command -->
+    <entry name="clickAction" type="Int"><default>0</default></entry>
+    <entry name="clickCommand" type="String"><default>xdg-open https://calendar.google.com</default></entry>
+    <entry name="stopwatch" type="Bool"><default>true</default></entry>
+    <!-- 0 = off, 1 = any window, 2 = maximised / fullscreen -->
+    <entry name="busyMode" type="Int"><default>0</default></entry>
+    <entry name="busyOpacity" type="Int"><default>20</default></entry>
+    <entry name="nightMode" type="Bool"><default>false</default></entry>
+    <!-- 0 = fixed hours, 1 = follow sunset / sunrise -->
+    <entry name="nightSchedule" type="Int"><default>1</default></entry>
+    <entry name="nightCity" type="String"><default></default></entry>
+    <entry name="nightLat" type="Double"><default>0</default></entry>
+    <entry name="nightLon" type="Double"><default>0</default></entry>
+    <!-- minutes after sunset (negative = before) -->
+    <entry name="nightOffset" type="Int"><default>30</default></entry>
+    <entry name="nightStart" type="Int"><default>23</default></entry>
+    <entry name="nightEnd" type="Int"><default>7</default></entry>
+    <entry name="nightOpacity" type="Int"><default>45</default></entry>
+  </group>
+</kcfg>

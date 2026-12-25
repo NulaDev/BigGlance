@@ -1,0 +1,17 @@
+{
+    "KPlugin": {
+        "Id": "org.glance.bigglance",
+        "Name": "BigGlance",
+        "Description": "Huge animated digital clock for the desktop",
+        "Category": "Date and Time",
+        "Icon": "clock",
+        "Version": "2.4.0",
+        "Website": "https://github.com/NulaDev/BigGlance",
+        "License": "GPL-2.0-or-later",
+        "Authors": [
+            { "Name": "NulaDev" }
+        ]
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
