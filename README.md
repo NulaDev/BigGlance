@@ -2,6 +2,8 @@
 
 A huge animated digital clock for the KDE Plasma 6 desktop.
 
+<img src="screenshots/BigGlance.png" alt="BigGlance screenshot" width="700">
+
 ## Features
 
 - Several digit styles, including solid, outline, neon, glass and retro LCD
