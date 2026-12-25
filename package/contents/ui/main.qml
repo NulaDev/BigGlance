@@ -720,6 +720,7 @@ PlasmoidItem {
                 width: Math.min(implicitWidth, timeBlock.width)
                 horizontalAlignment: Text.AlignHCenter
                 elide: Text.ElideRight
+                textFormat: Text.PlainText
                 text: "♪  " + (root.npText || " ")
                 opacity: root.npPlaying && root.npText ? 0.8 : 0
                 Behavior on opacity { NumberAnimation { duration: 500 } }
@@ -788,6 +789,7 @@ PlasmoidItem {
                     color: "white"; font.family: root.family; font.pixelSize: cardCol.fs; renderType: Text.QtRendering
                     anchors.horizontalCenter: parent.horizontalCenter
                     visible: root.cfg.showWeather && !!root.weather
+                    textFormat: Text.PlainText
                     text: root.weather
                           ? (root.weather.text ? root.weather.text + " · " : "") + root.weather.temp + root.weather.unit
                             + (root.weather.hi !== null && root.weather.lo !== null ? "  (↑" + root.weather.hi + "° ↓" + root.weather.lo + "°)" : "")
